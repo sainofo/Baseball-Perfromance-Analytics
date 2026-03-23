@@ -12,8 +12,8 @@ This project focuses on analyzing baseball player performance using data analyti
 ## 📊 Dataset
 - Source: (Add where your data came from — e.g., Kaggle, MLB Statcast, etc.)
 - Includes:
-  - Batting statistics (e.g., AVG, OBP, SLG)
-  - Pitching statistics (if applicable)
+  - Batting statistics
+  - Pitching statistics 
   - Game-level or season-level data
 
 ## 🛠️ Tools & Technologies
@@ -21,14 +21,14 @@ This project focuses on analyzing baseball player performance using data analyti
 - Pandas & NumPy
 - Matplotlib / Seaborn / Plotly
 - Jupyter Notebook
-- (Optional) Scikit-learn for modeling
+- Scikit-learn for modeling
 
 ## 🔍 Key Features
 - Data cleaning and preprocessing pipeline
 - Exploratory Data Analysis (EDA)
 - Visualization of performance metrics
 - Comparative analysis between players or teams
-- (Optional) Predictive modeling
+- Predictive modeling
 
 ## 📈 Sample Insights
 - Identified key metrics that correlate with high performance
@@ -37,11 +37,6 @@ This project focuses on analyzing baseball player performance using data analyti
 
 ## 🚀 Future Improvements
 - Incorporate real-time or larger datasets
-- Add advanced sabermetrics (e.g., WAR, wOBA)
+- Add advanced sabermetrics 
 - Improve predictive modeling accuracy
 - Build an interactive dashboard
-
-## 📷 Visualizations
-(Add screenshots or plots here)
-
-## 📁 Project Structure
